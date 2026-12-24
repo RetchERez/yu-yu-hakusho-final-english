@@ -2,13 +2,45 @@
 
 English translation and presentation patch for **Yu Yu Hakusho Final: Makai Saikyou Retsuden** on the Super Famicom / SNES, by Retch.
 
-**Latest: v1.1** — [download `yu_yu_hakusho_final_eng_v11.zip`](yu_yu_hakusho_final_eng_v11.zip) or grab it from [Releases](../../releases)
+**Latest: v1.2** — [download `yu_yu_hakusho_final_eng_v12.zip`](yu_yu_hakusho_final_eng_v12.zip) or grab it from [Releases](../../releases)
 
 | | |
 |---|---|
 | ![Title](screenshots/1_title.png) | ![Story](screenshots/2_story.png) |
 | ![Main menu](screenshots/3_main_menu.png) | ![Options](screenshots/4_options.png) |
 | ![Move list](screenshots/5_moves.png) | ![Battle quote](screenshots/6_battle_quote.png) |
+
+## What's new in v1.2
+
+- Translated the MOVES screens for Auto Mode 2, for all 14 fighters; they were still in Japanese
+- Translated the five secret hints shown after clearing Story Mode with an S-CLASS rank; they were still in Japanese
+- Fixed the big names on the tournament winner screen: Yomi showed as MI LOSER, Mukuro as YO and Yakumo as EVIL KING
+- Translated the message on the tournament winner screen
+- Translated the banner on Story Mode's tournament screen, which mixed MAJIN with Japanese text
+
+**Auto Mode 2 move lists**
+
+![Auto Mode 2 move lists](screenshots/17_auto_mode_2_all.png)
+
+**Tournament winner screen and Story Mode tournament banner**
+
+| | |
+|---|---|
+| ![Yomi wins](screenshots/8_winner_yomi.png) | ![Mukuro wins](screenshots/9_winner_mukuro.png) |
+| ![Yakumo wins](screenshots/10_winner_yakumo.png) | ![Story Mode tournament](screenshots/11_story_tournament.png) |
+
+**Secret hints (spoilers)**
+
+<details>
+<summary>Show the five hint pages</summary>
+
+| | |
+|---|---|
+| ![Yusuke hint](screenshots/12_hint_yusuke.png) | ![Sensui hint](screenshots/13_hint_sensui.png) |
+| ![Kurama hint](screenshots/14_hint_kurama.png) | ![Hiei hint](screenshots/15_hint_hiei.png) |
+| ![Yakumo hint](screenshots/16_hint_yakumo.png) | |
+
+</details>
 
 ## What's new in v1.1
 
@@ -49,13 +81,13 @@ English translation and presentation patch for **Yu Yu Hakusho Final: Makai Saik
 ## How to patch
 
 1. Get a clean, unheadered Japanese ROM of *Yu Yu Hakusho Final: Makai Saikyou Retsuden* (3,145,728 bytes)
-2. Apply `yu_yu_hakusho_final_eng_v11.ips` with [Floating IPS](https://www.smwcentral.net/?p=section&a=details&id=11474) or another IPS patcher
+2. Apply `yu_yu_hakusho_final_eng_v12.ips` with [Floating IPS](https://www.smwcentral.net/?p=section&a=details&id=11474) or another IPS patcher
 3. Play in bsnes (recommended), another accurate SNES emulator, or on hardware
 
 The patched ROM is 4 MB (4,194,304 bytes); the extra space holds the new text graphics.
-Patched ROM SHA-1: `73F3B04DDCCF8A5FDD2349A3C6407DD1BC68761A`
+Patched ROM SHA-1: `5A327199863A3491E9E3A6D3B6249610BF2887B3`
 
-v1.1 is cumulative: apply it to the clean Japanese ROM, not on top of v1.0.
+v1.2 is cumulative: apply it to the clean Japanese ROM, not on top of v1.0 or v1.1.
 
 ## Credits
 
