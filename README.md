@@ -96,3 +96,7 @@ v1.2 is cumulative: apply it to the clean Japanese ROM, not on top of v1.0 or v1
 - Original Manga: Yoshihiro Togashi
 
 Unofficial, noncommercial fan translation, not affiliated with or endorsed by the rights holders. No ROM is included; you must supply your own legally obtained copy.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
